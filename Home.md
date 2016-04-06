@@ -3,8 +3,6 @@
 安装仅210K的极小虚拟机[xhyve](http://xhyve.org)
 -----------------------------------------------
 
-<https://github.com/mist64/xhyve/blob/master/xhyve_logo.png>
-
 源码安装
 
     git clone https://github.com/mist64/xhyve
