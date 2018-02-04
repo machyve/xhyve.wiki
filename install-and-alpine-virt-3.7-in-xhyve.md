@@ -62,6 +62,7 @@ halt
 
 and the run.sh
 UUID was grap from the installed boot configuration.
+
 `#!/bin/bash`
 `KERNEL="vmlinuz"`
 `INITRD="initramfs"`
